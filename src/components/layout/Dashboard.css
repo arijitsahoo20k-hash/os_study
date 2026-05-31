@@ -1,0 +1,81 @@
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(155px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.stat-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1rem;
+  transition: border-color var(--t-fast);
+}
+.stat-card:hover { border-color: var(--border-hover); }
+
+.stat-icon {
+  margin-bottom: 0.75rem;
+  opacity: 0.7;
+}
+.stat-card-accent  .stat-icon { color: var(--accent); }
+.stat-card-blue    .stat-icon { color: #60a5fa; }
+.stat-card-warning .stat-icon { color: var(--warning); }
+.stat-card-purple  .stat-icon { color: #a78bfa; }
+.stat-card-success .stat-icon { color: var(--success); }
+.stat-card-muted   .stat-icon { color: var(--text-muted); }
+
+.stat-value {
+  font-size: 1.75rem;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  color: var(--text-primary);
+  line-height: 1;
+  margin-bottom: 0.35rem;
+}
+
+.stat-label {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* ─── Dashboard Grid ─────────────────────────────────────────── */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.dashboard-exam-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.dashboard-exam-row:last-child { border-bottom: none; }
+.dashboard-exam-title { font-size: 0.875rem; color: var(--text-primary); margin: 0; font-weight: 500; }
+.dashboard-exam-sub { font-size: 0.75rem; color: var(--text-muted); margin: 0.15rem 0 0; }
+
+.dashboard-todo-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.dashboard-todo-row:last-child { border-bottom: none; }
+.dashboard-todo-title { font-size: 0.875rem; color: var(--text-primary); }
+
+.dashboard-session-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.dashboard-session-row:last-child { border-bottom: none; }
+.dashboard-session-sub { font-size: 0.875rem; color: var(--text-primary); margin: 0; }
+.dashboard-session-date { font-size: 0.75rem; color: var(--text-muted); margin: 0.1rem 0 0; }

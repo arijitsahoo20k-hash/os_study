@@ -1,0 +1,113 @@
+.timer-card {
+  margin-bottom: 1.25rem;
+  text-align: center;
+  padding: 2.5rem 1.5rem;
+}
+
+.timer-display {
+  font-size: 3.5rem;
+  font-weight: 300;
+  letter-spacing: -0.05em;
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  margin-bottom: 1.25rem;
+  line-height: 1;
+}
+
+.timer-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+/* Weekly chart */
+.week-chart {
+  display: flex;
+  gap: 0.5rem;
+  align-items: flex-end;
+  height: 100px;
+  padding-top: 1.5rem;
+}
+
+.week-bar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  height: 100%;
+}
+
+.week-bar-val {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  min-height: 14px;
+  text-align: center;
+}
+
+.week-bar-track {
+  flex: 1;
+  width: 100%;
+  background: rgba(255,255,255,0.04);
+  border-radius: 4px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.week-bar-fill {
+  width: 100%;
+  background: var(--accent);
+  border-radius: 4px;
+  transition: height var(--t-slow);
+  min-height: 3px;
+}
+
+.week-bar.today .week-bar-fill { background: var(--success); }
+
+.week-bar-label {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.week-bar.today .week-bar-label { color: var(--text-accent); }
+
+/* Sessions */
+.sessions-list { display: flex; flex-direction: column; gap: 0.5rem; }
+
+.session-row { padding: 0.85rem 1rem; }
+
+.session-main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.session-subject { font-size: 0.875rem; font-weight: 500; color: var(--text-primary); margin: 0; }
+.session-date { font-size: 0.75rem; color: var(--text-muted); margin: 0.15rem 0 0; }
+.session-notes { font-size: 0.8rem; color: var(--text-muted); margin: 0.5rem 0 0; line-height: 1.5; }
+
+/* Mood selector */
+.mood-selector {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.mood-btn {
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  cursor: pointer;
+  font-family: var(--font-sans);
+  transition: all var(--t-fast);
+}
+.mood-btn:hover { border-color: var(--border-hover); color: var(--text-primary); }
+.mood-btn.selected { background: var(--accent-muted); border-color: var(--accent-border); color: var(--text-accent); }

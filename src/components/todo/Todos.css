@@ -1,0 +1,50 @@
+.todo-filters {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.todo-list { display: flex; flex-direction: column; gap: 0.5rem; }
+
+.todo-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.85rem 1rem;
+  transition: opacity var(--t-base), border-color var(--t-fast);
+}
+
+.todo-done { opacity: 0.5; }
+.todo-overdue { border-color: rgba(239, 68, 68, 0.25) !important; }
+
+/* Checkbox */
+.todo-check {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border-hover);
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+  transition: all var(--t-fast);
+  color: white;
+}
+.todo-check:hover { border-color: var(--accent); background: var(--accent-muted); }
+.todo-check.checked { background: var(--accent); border-color: var(--accent); }
+
+/* Content */
+.todo-content { flex: 1; min-width: 0; }
+.todo-main { display: flex; align-items: flex-start; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.25rem; }
+.todo-title { font-size: 0.9rem; font-weight: 500; color: var(--text-primary); line-height: 1.4; }
+.todo-done .todo-title { text-decoration: line-through; color: var(--text-muted); }
+.todo-meta { display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; }
+.todo-date { font-size: 0.75rem; color: var(--text-muted); }
+.todo-date.overdue { color: var(--danger); }
+.todo-desc { font-size: 0.8rem; color: var(--text-muted); line-height: 1.5; margin: 0; }
+.todo-status-select { font-size: 0.78rem; padding: 0.25rem 0.5rem; min-width: 90px; flex-shrink: 0; }
