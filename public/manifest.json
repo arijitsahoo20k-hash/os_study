@@ -6,7 +6,7 @@
   "display": "standalone",
   "background_color": "#0a0a0f",
   "theme_color": "#b4a7d6",
-  "orientation": "portrait-primary",
+  "orientation": "any",
   "categories": ["education", "productivity"],
   "icons": [
     {
